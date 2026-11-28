@@ -10,27 +10,23 @@ It is an unofficial, non-commercial fan project. It is not affiliated with Insom
 
 - **Your own copy of the game as an ISO:** *Ratchet & Clank: Going Commando*, NTSC-U (North America), version 1.01 (`SCUS-97268`). Other versions (PAL, other revisions) do not work yet. The installer checks your disc and tells you.
 - **Windows 10 or 11**, 64-bit.
-- **About 10 GB of free space** (about 6 GB if the ISO is on the same drive as the install folder).
-- Nothing else. Python and every tool the installer needs come inside the download.
+- **About 10 GB of free space.**
+- Nothing else. Everything the app needs comes inside the installer.
 
 ## How to install
 
-1. Download `OpenRAC.Commando.zip` from the newest build on the [Releases page](../../releases).
-2. Unzip the whole **OpenRAC Commando** folder somewhere you can write, for example `D:\Games\OpenRAC Commando`. Do not use *Program Files* or a cloud-synced folder.
-3. Double-click **`Install.bat`** and pick your ISO (or drop the ISO onto `Install.bat`).
-4. Wait about 5 minutes. The installer:
+1. Download `OpenRAC-Commando_x.y.z_x64-setup.exe` from the newest build on the [Releases page](../../releases/latest) and run it.
+2. Open **OpenRAC Commando** from the Start menu and pick your ISO.
+3. Press **Play**. The first time, the app:
    - checks that the disc is the right version,
-   - unpacks your disc into the `data` folder,
-   - gets the levels ready,
-   - builds the mod's new models from your own disc,
-   - creates the **OpenRAC Commando** shortcut on your desktop.
-5. Play from the desktop shortcut, or with **`Play OpenRAC Commando.bat`**.
+   - unpacks your disc and gets the levels ready,
+   - builds the mod's new models from your own disc.
 
-If Windows says the program is unknown, choose **More info** and then **Run anyway**. The build is not signed.
+   This takes about 10 minutes.
 
-**`Play without the mod.bat`** runs the original game with the mod turned off. It uses the same saves.
+If Windows says the program is unknown, choose **More info** and then **Run anyway**. The build is not signed by a publisher.
 
-If you move the folder, run `Install.bat` again. It only remakes the shortcut.
+The app has a switch to turn the mod off and play the original game, and it **updates itself**: new builds arrive in *Settings → Updates*. It installs next to the OpenRAC Launcher and keeps its own settings and saves.
 
 ## What is in this build
 
@@ -55,8 +51,7 @@ This is an early test build. Expect bugs.
 
 Tell us what you were doing, on which planet, and send:
 
-- `install_log.txt` from the install folder, for install problems;
-- the newest `.log` file in the `data` folder (and anything in `data\crashes`), for game problems.
+- the log from the app (**Help → Logs and crash reports**).
 
 ## How it works, and why there is nothing from the game here
 
@@ -64,7 +59,7 @@ Every new model in the mod starts from models that are on the game's disc. Those
 
 ## Source code and licenses
 
-- The game executable and the install tools are built from our fork of OpenRAC. `COMMIT.txt` in the download names the exact commit. OpenRAC's code is licensed as its repository states (GPL-3.0-or-later for the port); see the `licenses` folder.
+- The game executable and the install tools are built from our fork of OpenRAC. The app is built from the `commando/launcher` branch of the fork. OpenRAC's code is licensed as its repository states (GPL-3.0-or-later for the port); see the `licenses` folder.
 - Fork: <https://github.com/mikedesigns101-cell/OpenRAC>
 - The `licenses` folder also holds the licenses of Python, NumPy, Pillow and the other third-party parts.
 
