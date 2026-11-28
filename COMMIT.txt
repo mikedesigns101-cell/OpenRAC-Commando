@@ -1,0 +1,4 @@
+OpenRAC: Commando
+Executable and tools from the fork https://github.com/mikedesigns101-cell/OpenRAC
+commit: 0909b24f65f1ef06f74c11533dab5bb653fb6340
+Source code (GPL-3.0-or-later): https://github.com/mikedesigns101-cell/OpenRAC/tree/0909b24f65f1ef06f74c11533dab5bb653fb6340
