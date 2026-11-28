@@ -15,7 +15,7 @@ It is an unofficial, non-commercial fan project. It is not affiliated with Insom
 
 ## How to install
 
-1. Download `OpenRAC Commando.zip` from the [latest release](../../releases/latest).
+1. Download `OpenRAC.Commando.zip` from the newest build on the [Releases page](../../releases).
 2. Unzip the whole **OpenRAC Commando** folder somewhere you can write, for example `D:\Games\OpenRAC Commando`. Do not use *Program Files* or a cloud-synced folder.
 3. Double-click **`Install.bat`** and pick your ISO (or drop the ISO onto `Install.bat`).
 4. Wait about 5 minutes. The installer:
