@@ -45,7 +45,7 @@ If you move the folder, run `Install.bat` again. It only remakes the shortcut.
 
 This is an early test build. Expect bugs.
 
-- Some new weapon and enemy models still show the original game model. The weapon or enemy works the same; only the look is missing. More models are added with every build.
+- If the installer cannot build one of the mod's models, the game shows the original model for it. The weapon or enemy works the same.
 - The Chopper's weapon quest on Oozla can be hard to finish.
 - The game window title still says OpenRAC.
 - Only the NTSC-U v1.01 disc works.
