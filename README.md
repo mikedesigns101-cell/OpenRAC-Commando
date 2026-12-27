@@ -4,58 +4,61 @@
 
 It is an unofficial, non-commercial fan project. It is not affiliated with Insomniac Games, Sony Interactive Entertainment or the OpenRAC team.
 
-> **This download contains nothing from the game.** You need your own legal copy of the disc. The installer reads your disc and builds everything on your PC.
+> **This download contains nothing from any game.** You need your own legal copies of three discs. The app reads them and builds everything on your PC.
 
 ## What you need
 
-- **Your own copy of the game as an ISO:** *Ratchet & Clank: Going Commando*, NTSC-U (North America), version 1.01 (`SCUS-97268`). Other versions (PAL, other revisions) do not work yet. The installer checks your disc and tells you.
+- **Your own copies of three games, as ISO files, all NTSC-U (North America):**
+  - *Ratchet & Clank: Going Commando*, version 1.01 (`SCUS-97268`). This is the game you play.
+  - *Ratchet & Clank 3: Up Your Arsenal* (`SCUS-97353`).
+  - *Ratchet: Deadlocked* (`SCUS-97465`).
+
+  PAL and other versions do not work. The app checks each disc and tells you.
 - **Windows 10 or 11**, 64-bit.
-- **About 10 GB of free space.**
-- Nothing else. Everything the app needs comes inside the installer.
+- **About 15 GB of free space,** besides your three ISO files.
 
 ## How to install
 
 1. Download `OpenRAC-Commando_x.y.z_x64-setup.exe` from the newest build on the [Releases page](../../releases/latest) and run it.
-2. Open **OpenRAC Commando** from the Start menu and pick your ISO.
-3. Press **Play**. The first time, the app:
-   - checks that the disc is the right version,
-   - unpacks your disc and gets the levels ready,
-   - builds the mod's new models from your own disc.
-
-   This takes about 10 minutes.
+2. Open **OpenRAC Commando** from the Start menu, set the game up with your Going Commando ISO, and choose the other two ISOs under **Your three discs**.
+3. Press **Get ready and play**. The first time, the app checks your discs, unpacks what it needs, gets the levels ready and builds the mod's models. This takes about 20 to 45 minutes, depending on your computer.
 
 If Windows says the program is unknown, choose **More info** and then **Run anyway**. The build is not signed by a publisher.
 
-The app has a switch to turn the mod off and play the original game, and it **updates itself**: new builds arrive in *Settings → Updates*. It installs next to the OpenRAC Launcher and keeps its own settings and saves.
+The app has a switch to turn the mod off and play the original game, and it **updates itself**: new builds arrive in *Settings → Updates*. It installs next to the OpenRAC Launcher and keeps its own settings and saves. If you had a version up to 0.2.16, the update asks you for the two new discs; your saved game, armour and camera settings are kept.
 
 ## What is in this build
 
-- **Hologram HUD.** A new vendor screen, weapon wheel and pause menu. You can switch back to the game's own HUD at any time in *Options → Commando Protocol*.
-- **Weapon evolutions.** The Lancer keeps growing after its last level: **Mega**, **Ultra** and **Assault**. Each one changes how the weapon plays, and each has its own upgrade scene. The Chopper and the Blitz Gun have evolutions too.
-- **Commando enemies.** Elite versions of the game's enemies, built from parts of other enemies, with their own attacks. Every attack has a warning and can be dodged.
+- **Nine armour suits that Ratchet really wears,** collected piece by piece: bought at the new armour stands, won or found. Each gives bonuses when you wear its pieces.
+- **Weapon evolutions.** Weapons keep growing after their last level: **Mega** and beyond. Each form changes how the weapon plays.
+- **Gadgetron weapon forms.** A second line of four forms for the Lancer and for the Gravity Bomb.
+- **A Deadlocked line** for the Lancer, with four forms of its own.
+- **A new weapon wheel, vendor screen and pause menu,** drawn like the game. Other screen styles are in *Options → Commando Protocol*.
+- **Weapon quests** to earn the evolved forms, and the **Megapedia** to look them up.
+- **Megacorp contracts:** optional jobs on the planets.
+- **Commando enemies.** Elite versions of the game's enemies, built from parts of other enemies, with their own attacks to learn.
 - **Amalgams on Oozla.** Two new swamp enemies: the Mortar and the Fumigator.
-- **A changed Oozla.** A locked Megacorp cache you will come back for, more swamp life, and the first weapon quest.
-- **English and Spanish.**
+- **Planet conditions** that change how you fight on some planets. You can turn them off.
+- **English and Spanish** in the mod's own texts.
 
 ## Known issues
 
 This is an early test build. Expect bugs.
 
-- If the installer cannot build one of the mod's models, the game shows the original model for it. The weapon or enemy works the same.
-- The Chopper's weapon quest on Oozla can be hard to finish.
+- If the app cannot build one of the mod's weapon or enemy models, the game shows the original model for it. It works the same.
+- The Pulse Rifle can shoot over short enemies.
 - The game window title still says OpenRAC.
-- Only the NTSC-U v1.01 disc works.
-- Most of the testing so far is on the first two planets, Oozla and Maktar.
+- Only the NTSC-U discs named above work. Only tested on one PC so far.
 
 ## Reporting a bug
 
 Tell us what you were doing, on which planet, and send:
 
-- the log from the app (**Help → Logs and crash reports**).
+- the log from the app (the **Logs** tile on the game's page).
 
 ## How it works, and why there is nothing from the game here
 
-Every new model in the mod starts from models that are on the game's disc. Those belong to their owners, so we do not ship them. Instead the download carries **recipes**: which model to take from your disc, which parts to add, where they go and how to repaint them. The installer follows those recipes on your PC, with your disc, and checks every model it builds. If a model cannot be built, the game simply shows its original model.
+Every new model in the mod starts from models that are on the games' discs. Those belong to their owners, so we do not ship them. Instead the download carries **recipes**: which model to take from your discs, which parts to add, where they go and how to repaint them. The installer follows those recipes on your PC, with your discs, and checks every model it builds. If a model cannot be built, the game simply shows its original model.
 
 ## Source code and licenses
 
@@ -68,3 +71,5 @@ Every new model in the mod starts from models that are on the game's disc. Those
 ## Thanks
 
 To the OpenRAC team and community, whose work makes this possible.
+
+To Slim Cognito, for the [RAC2 Model Swap Framework](https://github.com/slimcognitohimself/slim-gc-model-swap-framework). Our model builder uses its parts code (MIT License, see the `licenses` folder) to bring in models from the player's own copies of Ratchet 3 and Deadlocked, and its approach shaped how we build the new armors.
